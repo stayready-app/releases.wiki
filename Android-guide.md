@@ -26,10 +26,16 @@ The app needs internet access, notifications and starting after a restart. It do
 
 First the screen **Before you connect** opens: what the app sends to StayReady, what StayReady servers can see and why the VPN permission is needed. Press **Agree and continue**.
 
+[![The first screen, Before you connect.](https://stayready-app.github.io/site-media/help/android/consent-en.webp)](https://stayready-app.github.io/site-media/help/android/consent-en.webp)
+*The first screen, Before you connect.*
+
 [![After it, the main screen: press Connect.](https://stayready-app.github.io/site-media/help/android/main-ready-en.webp)](https://stayready-app.github.io/site-media/help/android/main-ready-en.webp)
 *After it, the main screen: press Connect.*
 
 On the first **Connect** Android asks for permission to show notifications (Android 13 and later) and to create a VPN connection. Allow the VPN, otherwise the app cannot connect. Notifications can be refused: the VPN works without them.
+
+[![The VPN permission as a Samsung phone asks it: press OK.](https://stayready-app.github.io/site-media/help/android/vpn-permission-en.webp)](https://stayready-app.github.io/site-media/help/android/vpn-permission-en.webp)
+*The VPN permission as a Samsung phone asks it: press OK.*
 
 No account is needed. A new phone starts with a 7-day trial from its first connection, 1 GB a day with no time limit, and then has the FREE plan (see [Plans and limits](Help)).
 
