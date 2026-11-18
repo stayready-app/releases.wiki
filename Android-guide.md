@@ -26,16 +26,10 @@ The app needs internet access, notifications and starting after a restart. It do
 
 First the screen **Before you connect** opens: what the app sends to StayReady, what StayReady servers can see and why the VPN permission is needed. Press **Agree and continue**.
 
-[![The first screen, Before you connect.](https://stayready-app.github.io/site-media/help/android/consent-en.webp)](https://stayready-app.github.io/site-media/help/android/consent-en.webp)
-*The first screen, Before you connect.*
-
 [![After it, the main screen: press Connect.](https://stayready-app.github.io/site-media/help/android/main-ready-en.webp)](https://stayready-app.github.io/site-media/help/android/main-ready-en.webp)
 *After it, the main screen: press Connect.*
 
 On the first **Connect** Android asks for permission to show notifications (Android 13 and later) and to create a VPN connection. Allow the VPN, otherwise the app cannot connect. Notifications can be refused: the VPN works without them.
-
-[![The VPN permission as a Samsung phone asks it: press OK.](https://stayready-app.github.io/site-media/help/android/vpn-permission-en.webp)](https://stayready-app.github.io/site-media/help/android/vpn-permission-en.webp)
-*The VPN permission as a Samsung phone asks it: press OK.*
 
 No account is needed. A new phone starts with a 7-day trial from its first connection, 1 GB a day with no time limit, and then has the FREE plan (see [Plans and limits](Help)).
 
@@ -220,9 +214,6 @@ For a TV without Google Play (YaOS and others) or if you prefer, install the TV 
 
 ### The first start and the remote
 
-[![StayReady on the TV: the menu on the left, the connect button in the middle, the server and the plan on the right.](https://stayready-app.github.io/site-media/help/tv/app-main-en.webp)](https://stayready-app.github.io/site-media/help/tv/app-main-en.webp)
-*StayReady on the TV: the menu on the left, the connect button in the middle, the server and the plan on the right.*
-
 - StayReady appears among the TV's apps. On the first start confirm the **Before you connect** screen with OK.
 - The menu on the left: **Home**, **Routing**, **License**, **Diagnostics**, **Settings**, **Support**. The arrows move between the menu and the page, OK presses, Back returns to the main screen. The focused control has a frame.
 - On the first connection the TV asks for permission to create a VPN connection: confirm it with OK.
@@ -231,9 +222,6 @@ For a TV without Google Play (YaOS and others) or if you prefer, install the TV 
 ### Signing in and buying on a TV
 
 On a TV, signing in, buying, the license's web pages and the documents open as a QR code: point your phone's camera at it, continue on the phone and press **Done** on the TV. After signing in or paying the TV reads the license again and gets it at once. A letter to support opens the same way.
-
-[![A page opens on the phone: the QR code, the address to type and Done.](https://stayready-app.github.io/site-media/help/tv/app-qr-en.webp)](https://stayready-app.github.io/site-media/help/tv/app-qr-en.webp)
-*A page opens on the phone: the QR code, the address to type and Done.*
 
 The sign-in QR code is a one-time link into your account: do not show it to anyone else.
 
